@@ -1,0 +1,38 @@
+public class mobile{
+    public static void main(String[] args){
+    samsung s=new samsung();
+    s.phone();
+    s.S25();
+    Iphone i=new Iphone();
+    i.phone();
+    i.I16pro();
+    iqoo iq=new iqoo();
+    iq.phone();
+    iq.iqoo15();
+    }
+}
+
+class phones{
+    void phone(){
+        System.out.println("I like to buy a phone...");
+    }
+}
+
+class samsung extends phones{
+    void S25(){
+        System.out.println("I like to buy Samsung S25...");
+    }
+}
+
+class Iphone extends phones{
+    void I16pro(){
+        System.out.println("I like to buy Iphone 16 pro");
+    }
+}
+
+class iqoo extends phones{
+    void iqoo15(){
+        System.out.println("I like to buy Iqoo 15");
+    }
+}
+
